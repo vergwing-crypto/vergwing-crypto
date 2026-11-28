@@ -1,4 +1,4 @@
-## Привет! Я [Ваше Имя] 👋
+## Привет! Я [Виталий] 👋
 
 **Frontend-разработчик** | React · TypeScript · Tailwind CSS
 
@@ -10,6 +10,7 @@
 |--------|----------|------------|--------|
 | [Algorithm Visualizer](https://github.com/ваш-ник/algo-visualizer) | Визуализация сортировок с анимацией | React, TS, Vite | ✅ |
 | [Smart Text Editor](https://smart-text-editor.vercel.app) | Умный редактор с голосом и буфером | React, TS, Web API | ✅ |
+| [Postcard-for-the-website](https://postcard-for-the-website.netlify.app/) | Веб открытка | React, TS, CSS, JS | ✅ |
 
 ### 🛠 Технологический стек
 
