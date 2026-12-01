@@ -22,7 +22,7 @@
 
 - &#128188; LinkedIn(пока не доступна): [ссылка]
 - &#128232; Email: [perenos.cannon295@passfwd.com]
-- &#127757; Сайт/портфолио: [Ссылка]([url](https://sitepersonal.netlify.app/))
+- &#127757; Сайт/портфолио: https://sitepersonal.netlify.app/
 - &#9883; Профиль на ХабрКарьера: (https://career.habr.com/v_wing)
 - &#9992; ТГ профиль https://t.me/v_wing
 
