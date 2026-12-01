@@ -21,7 +21,7 @@
 ### &#128236; Мои контакты
 
 - &#128188; LinkedIn(пока не доступна): [ссылка]
-- &#128232; Email: [verg_wing@proton.me]
+- &#128232; Email: [perenos.cannon295@passfwd.com]
 - &#127757; Сайт/портфолио: [ссылка]
 - &#9883; Профиль на ХабрКарьера: (https://career.habr.com/v_wing)
 - &#9992; ТГ профиль https://t.me/v_wing
